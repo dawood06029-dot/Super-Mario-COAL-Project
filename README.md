@@ -11,7 +11,7 @@ All sprites, tiles, screens and the level are original team artwork.
 | Item | Value |
 |---|---|
 | Course | EL2003 Computer Organization and Assembly Language |
-| Team | Ahmad Afan (25F-XXXX), *Student 2 (25F-XXXX)*, *Student 3 (25F-XXXX)* |
+| Team | Ahmad Afan (25M-3028), *Student 2 (25F-3060)* |
 | Output | `MARIO.COM` (about 20 KB, entry at `100h`) |
 | Assembler | NASM 2.x, `cpu 186` (no 386 instructions, only 16-bit registers) |
 | Emulator | DOSBox 0.74-3 or later |
@@ -111,9 +111,9 @@ Every rule below is implemented and was exercised in DOSBox (see the report scre
 
 | Member | Modules |
 |---|---|
-| Student 1 — Ahmad Afan | 1, 2, 3 (skeleton, video, map) |
-| Student 2 | 4, 5, 6 (sprites, frame buffer, camera) |
-| Student 3 | 7, 8 (keyboard and timer interrupts) + shared 9–15 |
+| Student 1 — Ahmad Afan | 1, 2, 3, 7 (skeleton, video, map, Keyboard) +shared 9-15 |
+| Student 2 - Dawood| 4, 5, 6, 8 (sprites, frame buffer, camera, interrupts) + shared 9-15 |
+
 
 ## 6. Bonus features (listed as required by the handout)
 
