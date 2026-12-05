@@ -4,14 +4,10 @@ A one-level side-scrolling platform game written entirely in **16-bit x86 real-m
 (NASM), built as a single-segment `MARIO.COM` and run in **DOSBox 0.74-3**.
 All sprites, tiles, screens and the level are original team artwork.
 
-> **Before you submit:** replace `25F-0000`, the section and the member names in this README,
-> in the report title page and in the repository / report file name
-> (`COAL_Project_BCS_A_25F-0000_25F-0000`).
-
 | Item | Value |
 |---|---|
 | Course | EL2003 Computer Organization and Assembly Language |
-| Team | Ahmad Afan (25M-3028), *Student 2 (25F-3060)* |
+| Team | Ahmad Afan Khan (25M-3028); Dawood (25F-3060) |
 | Output | `MARIO.COM` (about 20 KB, entry at `100h`) |
 | Assembler | NASM 2.x, `cpu 186` (no 386 instructions, only 16-bit registers) |
 | Emulator | DOSBox 0.74-3 or later |
@@ -107,13 +103,17 @@ Every rule below is implemented and was exercised in DOSBox (see the report scre
 * **Frame order (Playing):** tick wait → keys → hero → enemies → hero/entity collisions → coins →
   clock → pit/time/flag checks → camera → draw → copy to screen.
 
-## 5. Division of modules (edit to match your team)
+## 5. Division of modules
 
-| Member | Modules |
-|---|---|
-| Student 1 — Ahmad Afan | 1, 2, 3, 7 (skeleton, video, map, Keyboard) +shared 9-15 |
-| Student 2 - Dawood| 4, 5, 6, 8 (sprites, frame buffer, camera, interrupts) + shared 9-15 |
+The project is completed by a two-member team. Modules 1–7 are assigned to Ahmad,
+Modules 8–14 are assigned to Dawood, and Module 15 is shared by both members.
+The shared module is counted as a contribution by each member.
 
+| Member | Registration number | Assigned modules |
+|---|---|---|
+| Ahmad Afan Khan | 25M-3028 | Modules 1–7 (7 modules) |
+| Dawood | 25F-3060 | Modules 8–14 (7 modules) and Module 15 (shared; 8 modules credited including the shared module) |
+| Both members | — | Module 15: Win, lose, restart, and exit |
 
 ## 6. Bonus features (listed as required by the handout)
 
@@ -151,5 +151,6 @@ no cheat keys.
 * The handout copy we received contained 21 of its 27 pages, so Appendix A (tables A.1–A.5) was
   not available. The key map, tile codes and physics constants above are our own, chosen to
   satisfy Section 5 (jump height, pipe / pit sizes, speeds at 30 frames per second).
+* Repository: https://github.com/dawood06029-dot/Super-Mario-COAL-Project
 * Suggested commit history: `Module 1: COM skeleton and clean exit`, `Module 2: VGA mode 13h,
   palette, PutPixel, FillRect`, `Module 3: level text map and DrawMap`, … one commit per module.
